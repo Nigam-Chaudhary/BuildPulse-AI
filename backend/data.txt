@@ -1,0 +1,17 @@
+Install dependencies - 12
+Run tests - 45
+Lint - 5
+Build image - 60
+Deploy - 30
+Checkout code - 6
+Install dependencies - 18
+Compile source - 28
+Run unit tests - 42
+Run integration tests - 65
+Lint check - 7
+Security scan - 38
+Build Docker image - 90
+Push to registry - 22
+Deploy staging - 35
+Smoke tests - 20
+Deploy production - 50
